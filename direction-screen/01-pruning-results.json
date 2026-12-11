@@ -1,0 +1,240 @@
+{
+  "yelp": {
+    "splits": {
+      "11": {
+        "validation": {
+          "full": 0.45398935592812634,
+          "rur": 0.44138898267780635,
+          "rtr": 0.45720343646236655,
+          "rsr": 0.41352229730256224
+        },
+        "selected": "rtr",
+        "test_n": 9191,
+        "test": {
+          "full": 0.44306691439631224,
+          "rtr": 0.4445146223158368,
+          "rsr": 0.41337950266171436
+        },
+        "comparisons": {
+          "full": {
+            "ap_delta": 0.0,
+            "p95_reduction": 0.0,
+            "passes": false
+          },
+          "rtr": {
+            "ap_delta": 0.0014477079195245879,
+            "p95_reduction": 0.2153802150288575,
+            "passes": true
+          },
+          "rsr": {
+            "ap_delta": -0.02968741173459788,
+            "p95_reduction": 0.6956370553377094,
+            "passes": false
+          }
+        }
+      },
+      "23": {
+        "validation": {
+          "full": 0.45014310110755384,
+          "rur": 0.42817800292404407,
+          "rtr": 0.4495024156365254,
+          "rsr": 0.4190156672397323
+        },
+        "selected": "full",
+        "test_n": 9191,
+        "test": {
+          "full": 0.4564167742352733,
+          "rsr": 0.4240176134818753
+        },
+        "comparisons": {
+          "full": {
+            "ap_delta": 0.0,
+            "p95_reduction": 0.0,
+            "passes": false
+          },
+          "rsr": {
+            "ap_delta": -0.03239916075339805,
+            "p95_reduction": 0.6956370553377094,
+            "passes": false
+          }
+        }
+      },
+      "47": {
+        "validation": {
+          "full": 0.4581585376465769,
+          "rur": 0.4395962354956793,
+          "rtr": 0.45906083722321805,
+          "rsr": 0.4169388809703434
+        },
+        "selected": "rtr",
+        "test_n": 9191,
+        "test": {
+          "full": 0.43028454246031494,
+          "rtr": 0.4355425403629846,
+          "rsr": 0.3996491999697336
+        },
+        "comparisons": {
+          "full": {
+            "ap_delta": 0.0,
+            "p95_reduction": 0.0,
+            "passes": false
+          },
+          "rtr": {
+            "ap_delta": 0.0052579979026696755,
+            "p95_reduction": 0.2153802150288575,
+            "passes": true
+          },
+          "rsr": {
+            "ap_delta": -0.030635342490581363,
+            "p95_reduction": 0.6956370553377094,
+            "passes": false
+          }
+        }
+      }
+    },
+    "edges": {
+      "rur": 49315,
+      "rtr": 573616,
+      "rsr": 3402743
+    },
+    "largest": "rsr",
+    "benchmark": {
+      "full": {
+        "cold_ms": 885.3638269999919,
+        "build_peak_mib": 457.3046875,
+        "p50_ms": 124.66446500002348,
+        "p95_ms": 148.7624357500522,
+        "peak_mib": 457.3046875,
+        "timed_runs": 60
+      },
+      "rtr": {
+        "cold_ms": 451.61361099997066,
+        "build_peak_mib": 457.3046875,
+        "p50_ms": 95.99234849997629,
+        "p95_ms": 116.72195034998936,
+        "peak_mib": 457.3046875,
+        "timed_runs": 60
+      },
+      "rsr": {
+        "cold_ms": 63.87764700002663,
+        "build_peak_mib": 457.3046875,
+        "p50_ms": 37.07633999999871,
+        "p95_ms": 45.27777300002071,
+        "peak_mib": 457.3046875,
+        "timed_runs": 60
+      }
+    },
+    "passes": false,
+    "simple_passes": false
+  },
+  "amazon": {
+    "splits": {
+      "11": {
+        "validation": {
+          "full": 0.8849053674167162,
+          "upu": 0.8829131461674793,
+          "usu": 0.8695963498487174,
+          "uvu": 0.8792509641709069
+        },
+        "selected": "full",
+        "test_n": 1728,
+        "test": {
+          "full": 0.9106988438721085,
+          "usu": 0.8898868025893294
+        },
+        "comparisons": {
+          "full": {
+            "ap_delta": 0.0,
+            "p95_reduction": 0.0,
+            "passes": false
+          },
+          "usu": {
+            "ap_delta": -0.020812041282779137,
+            "p95_reduction": 0.6918287028087806,
+            "passes": false
+          }
+        }
+      },
+      "23": {
+        "validation": {
+          "full": 0.8617413290622378,
+          "upu": 0.853450741958945,
+          "usu": 0.858609892643366,
+          "uvu": 0.8579353430863782
+        },
+        "selected": "full",
+        "test_n": 1728,
+        "test": {
+          "full": 0.9043884532123849,
+          "usu": 0.8834757249991533
+        },
+        "comparisons": {
+          "full": {
+            "ap_delta": 0.0,
+            "p95_reduction": 0.0,
+            "passes": false
+          },
+          "usu": {
+            "ap_delta": -0.020912728213231646,
+            "p95_reduction": 0.6918287028087806,
+            "passes": false
+          }
+        }
+      },
+      "47": {
+        "validation": {
+          "full": 0.8693769355143658,
+          "upu": 0.8632279886823352,
+          "usu": 0.8595645786844944,
+          "uvu": 0.8677327621947909
+        },
+        "selected": "full",
+        "test_n": 1728,
+        "test": {
+          "full": 0.9021039335610899,
+          "usu": 0.8853819259634919
+        },
+        "comparisons": {
+          "full": {
+            "ap_delta": 0.0,
+            "p95_reduction": 0.0,
+            "passes": false
+          },
+          "usu": {
+            "ap_delta": -0.01672200759759801,
+            "p95_reduction": 0.6918287028087806,
+            "passes": false
+          }
+        }
+      }
+    },
+    "edges": {
+      "upu": 175608,
+      "usu": 3566479,
+      "uvu": 1036737
+    },
+    "largest": "usu",
+    "benchmark": {
+      "full": {
+        "cold_ms": 564.0086969999629,
+        "build_peak_mib": 486.08203125,
+        "p50_ms": 98.11113899996826,
+        "p95_ms": 105.70214860006786,
+        "peak_mib": 486.08203125,
+        "timed_runs": 60
+      },
+      "usu": {
+        "cold_ms": 135.37255200003528,
+        "build_peak_mib": 474.53125,
+        "p50_ms": 26.413551999951324,
+        "p95_ms": 32.574368249981944,
+        "peak_mib": 474.53125,
+        "timed_runs": 60
+      }
+    },
+    "passes": false,
+    "simple_passes": false
+  },
+  "practical_pass": false,
+  "simple_pass": false
+}
