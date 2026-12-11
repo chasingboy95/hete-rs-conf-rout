@@ -62,8 +62,11 @@ def inspect(path):
         edges = f["edges"]
         e = canonical(edges)
         masks = [f[k].astype(bool) for k in ("train_masks", "val_masks", "test_masks")]
-    if masks[0].shape[0] == n:
+    if masks[0].ndim == 1:
+        masks = [mask[None, :] for mask in masks]
+    elif masks[0].shape[0] == n:
         masks = [mask.T for mask in masks]
+    assert all(mask.ndim == 2 and mask.shape == masks[0].shape for mask in masks)
     assert e.min() >= 0 and e.max() < n
     text = text_rows(path)
     assert len(text) == n
