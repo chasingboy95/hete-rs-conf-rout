@@ -1,0 +1,49 @@
+{
+  "hashes": {
+    "txs_features.csv": "2db326ec8ddb68f1d810c1834e1ff62e0a8300378f0984a1e3b2ca82a439821b",
+    "txs_edgelist.csv": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+    "AddrTx_edgelist.csv": "f5f903f752387f66a1bccaeff54e293b2e8470fcddf5eb56b88aa06fd23a8f3b",
+    "TxAddr_edgelist.csv": "9f5afbdde7bc3d91fb7a4655be55799d6504cd0063ae55a0753a5a41189932b8"
+  },
+  "edges": {
+    "total": 234355,
+    "missing_time": 0,
+    "within_step": 234355,
+    "forward": 0,
+    "backward": 0
+  },
+  "incidence_rows_outside_graph": {
+    "input_address": 0,
+    "output_address": 0
+  },
+  "incidence_rows_missing_address": {
+    "input_address": 0,
+    "output_address": 0
+  },
+  "windows": {
+    "35-39": {
+      "transactions": 20857,
+      "tx_past_covered": 0,
+      "wallet_past_covered": 4702,
+      "with_input": 20597,
+      "with_output": 20597,
+      "min_step_n": 2760
+    },
+    "40-44": {
+      "transactions": 27001,
+      "tx_past_covered": 0,
+      "wallet_past_covered": 5720,
+      "with_input": 26766,
+      "with_output": 26766,
+      "min_step_n": 4481
+    },
+    "45-49": {
+      "transactions": 19646,
+      "tx_past_covered": 0,
+      "wallet_past_covered": 4738,
+      "with_input": 19577,
+      "with_output": 19577,
+      "min_step_n": 2454
+    }
+  }
+}
