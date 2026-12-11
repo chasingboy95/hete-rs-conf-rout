@@ -1,0 +1,253 @@
+{
+  "close_backbone_action_route": false,
+  "concentrate_minus_disperse_gain": {
+    "11": -9.668508995142044e-06,
+    "23": 0.00017612978471365226,
+    "47": 0.00011060446704203031
+  },
+  "concentration_hypothesis_supported": false,
+  "evaluator_sha256": "9bf6b4c294aee9dcc7acff9e4c954c23dff9757cdc9121105d318453be6fe70e",
+  "frozen_manifest_sha256": "1adb7167dda21bb44d6eb18b1c25aaa1214eabb3398f0b8b6eb2a33b53ea4431",
+  "independent_replication": false,
+  "original_mean_gain": -0.0015091587492763552,
+  "original_min_gain": -0.00187946432373981,
+  "runs": {
+    "11": {
+      "concentrated": {
+        "ap": {
+          "full": 0.44309691937293305,
+          "global": 0.4445146223158368,
+          "local": 0.44159317333786546,
+          "oracle": 0.5132075903138604,
+          "random_max": 0.4454737097070113,
+          "random_mean": 0.4427659506339753,
+          "random_min": 0.4406288968336758
+        },
+        "enrichment": {
+          "eligible": 4711,
+          "eligible_touched": 40,
+          "ratio": 1.0252448313384115,
+          "selected": 919,
+          "selected_touched": 8
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07011067094092738,
+        "paired_gain": {
+          "full": -0.001503746035067588,
+          "global": -0.0029214489779713637,
+          "random_mean": -0.001172777296109817
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      },
+      "dispersed": {
+        "ap": {
+          "full": 0.4429998314913834,
+          "global": 0.4445146223158368,
+          "local": 0.44150575396531094,
+          "oracle": 0.5131486931769709,
+          "random_max": 0.44528406276725613,
+          "random_mean": 0.4429224689633805,
+          "random_min": 0.4397608536097598
+        },
+        "enrichment": {
+          "eligible": 4711,
+          "eligible_touched": 101,
+          "ratio": 0.5583016408278477,
+          "selected": 919,
+          "selected_touched": 11
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07014886168558748,
+        "paired_gain": {
+          "full": -0.001494077526072446,
+          "global": -0.003008868350525884,
+          "random_mean": -0.001416714998069557
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      },
+      "original": {
+        "ap": {
+          "full": 0.44306691439631224,
+          "global": 0.4445146223158368,
+          "local": 0.4415663720991067,
+          "oracle": 0.5131924986058948,
+          "random_max": 0.44540762002306267,
+          "random_mean": 0.4427526926655612,
+          "random_min": 0.44061237886377763
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07012558420958254,
+        "paired_gain": {
+          "full": -0.0015005422972055316,
+          "global": -0.0029482502167301194,
+          "random_mean": -0.001186320566454513
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      }
+    },
+    "23": {
+      "concentrated": {
+        "ap": {
+          "full": 0.45645190161399074,
+          "global": 0.46240606988829974,
+          "local": 0.4553857576319206,
+          "oracle": 0.5292145549345032,
+          "random_max": 0.4585985108409276,
+          "random_mean": 0.45614156711119586,
+          "random_min": 0.45335187227416185
+        },
+        "enrichment": {
+          "eligible": 4794,
+          "eligible_touched": 45,
+          "ratio": 0.9273848385926732,
+          "selected": 919,
+          "selected_touched": 8
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07276265332051246,
+        "paired_gain": {
+          "full": -0.0010661439820701668,
+          "global": -0.007020312256379169,
+          "random_mean": -0.0007558094792752823
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      },
+      "dispersed": {
+        "ap": {
+          "full": 0.4562738226591859,
+          "global": 0.46240606988829974,
+          "local": 0.4550315488924021,
+          "oracle": 0.5290584099682846,
+          "random_max": 0.4588230628853454,
+          "random_mean": 0.4561614928852839,
+          "random_min": 0.4545579540348446
+        },
+        "enrichment": {
+          "eligible": 4794,
+          "eligible_touched": 124,
+          "ratio": 0.9255151110955104,
+          "selected": 919,
+          "selected_touched": 22
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07278458730909865,
+        "paired_gain": {
+          "full": -0.001242273766783819,
+          "global": -0.007374520995897638,
+          "random_mean": -0.001129943992881799
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      },
+      "original": {
+        "ap": {
+          "full": 0.4564167742352733,
+          "global": 0.46240606988829974,
+          "local": 0.4552693046083896,
+          "oracle": 0.5291792657016419,
+          "random_max": 0.4585187521856677,
+          "random_mean": 0.4561619007988972,
+          "random_min": 0.4538056468323684
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07276249146636854,
+        "paired_gain": {
+          "full": -0.0011474696268837237,
+          "global": -0.00713676527991014,
+          "random_mean": -0.0008925961905075774
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      }
+    },
+    "47": {
+      "concentrated": {
+        "ap": {
+          "full": 0.4302883253008264,
+          "global": 0.4355425403629846,
+          "local": 0.4284102657290287,
+          "oracle": 0.5096425809618815,
+          "random_max": 0.43278772205493105,
+          "random_mean": 0.42981106547043024,
+          "random_min": 0.42747281623110844
+        },
+        "enrichment": {
+          "eligible": 4720,
+          "eligible_touched": 37,
+          "ratio": 0.5552451254301092,
+          "selected": 919,
+          "selected_touched": 4
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07935425566105514,
+        "paired_gain": {
+          "full": -0.0018780595717977078,
+          "global": -0.007132274633955937,
+          "random_mean": -0.0014007997414015594
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      },
+      "dispersed": {
+        "ap": {
+          "full": 0.4302803775176502,
+          "global": 0.4355425403629846,
+          "local": 0.42829171347881045,
+          "oracle": 0.5096599251428074,
+          "random_max": 0.43213900626296403,
+          "random_mean": 0.4296625763334887,
+          "random_min": 0.4273291761270853
+        },
+        "enrichment": {
+          "eligible": 4720,
+          "eligible_touched": 122,
+          "ratio": 1.0945610874257479,
+          "selected": 919,
+          "selected_touched": 26
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07937954762515725,
+        "paired_gain": {
+          "full": -0.001988664038839738,
+          "global": -0.007250826884174166,
+          "random_mean": -0.0013708628546782453
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      },
+      "original": {
+        "ap": {
+          "full": 0.43028454246031494,
+          "global": 0.4355425403629846,
+          "local": 0.42840507813657513,
+          "oracle": 0.5096362563197796,
+          "random_max": 0.43197610279946913,
+          "random_mean": 0.42950247654494744,
+          "random_min": 0.42659410234901557
+        },
+        "global_relation": "rtr",
+        "oracle_gain": 0.07935171385946466,
+        "paired_gain": {
+          "full": -0.00187946432373981,
+          "global": -0.007137462226409486,
+          "random_mean": -0.0010973984083723076
+        },
+        "scored": 9191,
+        "switch_rate": 0.09998911979109999,
+        "switches": 919
+      }
+    }
+  }
+}
