@@ -1,0 +1,1131 @@
+{
+  "class_counts": {
+    "illicit": 4545,
+    "licit": 42019,
+    "unknown": 157205
+  },
+  "code_sha256": "2034105859a3ba7523233d60a293eaf44e9108c8878ceafbca324ecc1b315f37",
+  "decision": "independent_replication",
+  "lock": "fed5b947b2ad91a1c0de70b2e4c7ee8d9eb05c1f",
+  "matched_count_newer": {
+    "35-39": {
+      "added": 4,
+      "budget": 206,
+      "covered": 4702,
+      "known": 5486,
+      "known_covered": 2640,
+      "known_positive": 447,
+      "lost": 46,
+      "models": {
+        "graph": {
+          "ap": 0.8049330269331573,
+          "hits": 13,
+          "known_licit_reviewed": 0,
+          "unknown_reviewed": 193
+        },
+        "tabular": {
+          "ap": 0.8621775399837458,
+          "hits": 55,
+          "known_licit_reviewed": 1,
+          "unknown_reviewed": 150
+        }
+      },
+      "n": 20857,
+      "net": -42,
+      "steps": {
+        "35": {
+          "added": 0,
+          "budget": 55,
+          "graph_hits": 0,
+          "graph_unknown": 55,
+          "known_positive": 182,
+          "lost": 35,
+          "n": 5507,
+          "tabular_hits": 35,
+          "tabular_unknown": 20,
+          "wallet_covered": 1304
+        },
+        "36": {
+          "added": 0,
+          "budget": 63,
+          "graph_hits": 0,
+          "graph_unknown": 63,
+          "known_positive": 33,
+          "lost": 8,
+          "n": 6393,
+          "tabular_hits": 8,
+          "tabular_unknown": 54,
+          "wallet_covered": 1312
+        },
+        "37": {
+          "added": 1,
+          "budget": 33,
+          "graph_hits": 7,
+          "graph_unknown": 26,
+          "known_positive": 40,
+          "lost": 0,
+          "n": 3306,
+          "tabular_hits": 6,
+          "tabular_unknown": 27,
+          "wallet_covered": 565
+        },
+        "38": {
+          "added": 0,
+          "budget": 28,
+          "graph_hits": 0,
+          "graph_unknown": 28,
+          "known_positive": 111,
+          "lost": 0,
+          "n": 2891,
+          "tabular_hits": 0,
+          "tabular_unknown": 28,
+          "wallet_covered": 687
+        },
+        "39": {
+          "added": 3,
+          "budget": 27,
+          "graph_hits": 6,
+          "graph_unknown": 21,
+          "known_positive": 81,
+          "lost": 3,
+          "n": 2760,
+          "tabular_hits": 6,
+          "tabular_unknown": 21,
+          "wallet_covered": 834
+        }
+      },
+      "train_n": 25207,
+      "train_positive": 2542,
+      "validation_n": 956,
+      "validation_positive": 60,
+      "wallet_covered_positive": 11
+    },
+    "40-44": {
+      "added": 1,
+      "budget": 267,
+      "covered": 5720,
+      "known": 7458,
+      "known_covered": 2547,
+      "known_positive": 515,
+      "lost": 0,
+      "models": {
+        "graph": {
+          "ap": 0.4146861529713507,
+          "hits": 1,
+          "known_licit_reviewed": 48,
+          "unknown_reviewed": 218
+        },
+        "tabular": {
+          "ap": 0.3288037433547871,
+          "hits": 0,
+          "known_licit_reviewed": 52,
+          "unknown_reviewed": 215
+        }
+      },
+      "n": 27001,
+      "net": 1,
+      "steps": {
+        "40": {
+          "added": 1,
+          "budget": 44,
+          "graph_hits": 1,
+          "graph_unknown": 26,
+          "known_positive": 112,
+          "lost": 0,
+          "n": 4481,
+          "tabular_hits": 0,
+          "tabular_unknown": 22,
+          "wallet_covered": 879
+        },
+        "41": {
+          "added": 0,
+          "budget": 53,
+          "graph_hits": 0,
+          "graph_unknown": 43,
+          "known_positive": 116,
+          "lost": 0,
+          "n": 5342,
+          "tabular_hits": 0,
+          "tabular_unknown": 36,
+          "wallet_covered": 980
+        },
+        "42": {
+          "added": 0,
+          "budget": 71,
+          "graph_hits": 0,
+          "graph_unknown": 66,
+          "known_positive": 239,
+          "lost": 0,
+          "n": 7140,
+          "tabular_hits": 0,
+          "tabular_unknown": 61,
+          "wallet_covered": 1863
+        },
+        "43": {
+          "added": 0,
+          "budget": 50,
+          "graph_hits": 0,
+          "graph_unknown": 34,
+          "known_positive": 24,
+          "lost": 0,
+          "n": 5063,
+          "tabular_hits": 0,
+          "tabular_unknown": 49,
+          "wallet_covered": 853
+        },
+        "44": {
+          "added": 0,
+          "budget": 49,
+          "graph_hits": 0,
+          "graph_unknown": 49,
+          "known_positive": 24,
+          "lost": 0,
+          "n": 4975,
+          "tabular_hits": 0,
+          "tabular_unknown": 47,
+          "wallet_covered": 1145
+        }
+      },
+      "train_n": 29379,
+      "train_positive": 3425,
+      "validation_n": 1939,
+      "validation_positive": 192,
+      "wallet_covered_positive": 14
+    },
+    "45-49": {
+      "added": 0,
+      "budget": 194,
+      "covered": 4738,
+      "known": 3726,
+      "known_covered": 2057,
+      "known_positive": 121,
+      "lost": 0,
+      "models": {
+        "graph": {
+          "ap": 0.07589716476806965,
+          "hits": 0,
+          "known_licit_reviewed": 1,
+          "unknown_reviewed": 193
+        },
+        "tabular": {
+          "ap": 0.037927417460594574,
+          "hits": 0,
+          "known_licit_reviewed": 20,
+          "unknown_reviewed": 174
+        }
+      },
+      "n": 19646,
+      "net": 0,
+      "steps": {
+        "45": {
+          "added": 0,
+          "budget": 55,
+          "graph_hits": 0,
+          "graph_unknown": 55,
+          "known_positive": 5,
+          "lost": 0,
+          "n": 5598,
+          "tabular_hits": 0,
+          "tabular_unknown": 49,
+          "wallet_covered": 1457
+        },
+        "46": {
+          "added": 0,
+          "budget": 35,
+          "graph_hits": 0,
+          "graph_unknown": 35,
+          "known_positive": 2,
+          "lost": 0,
+          "n": 3519,
+          "tabular_hits": 0,
+          "tabular_unknown": 35,
+          "wallet_covered": 782
+        },
+        "47": {
+          "added": 0,
+          "budget": 51,
+          "graph_hits": 0,
+          "graph_unknown": 51,
+          "known_positive": 22,
+          "lost": 0,
+          "n": 5121,
+          "tabular_hits": 0,
+          "tabular_unknown": 41,
+          "wallet_covered": 1230
+        },
+        "48": {
+          "added": 0,
+          "budget": 29,
+          "graph_hits": 0,
+          "graph_unknown": 28,
+          "known_positive": 36,
+          "lost": 0,
+          "n": 2954,
+          "tabular_hits": 0,
+          "tabular_unknown": 25,
+          "wallet_covered": 496
+        },
+        "49": {
+          "added": 0,
+          "budget": 24,
+          "graph_hits": 0,
+          "graph_unknown": 24,
+          "known_positive": 56,
+          "lost": 0,
+          "n": 2454,
+          "tabular_hits": 0,
+          "tabular_unknown": 24,
+          "wallet_covered": 773
+        }
+      },
+      "train_n": 34197,
+      "train_positive": 3828,
+      "validation_n": 2961,
+      "validation_positive": 48,
+      "wallet_covered_positive": 21
+    }
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "source_labels_sha256": "013a11742969071a906878ded0319571df0657f9b7133e5c6cdb36217bf0d240",
+  "trigger_delays": [
+    2
+  ],
+  "windows": {
+    "35-39": {
+      "0": {
+        "added": 4,
+        "budget": 206,
+        "covered": 4702,
+        "known": 5486,
+        "known_covered": 2640,
+        "known_positive": 447,
+        "lost": 44,
+        "models": {
+          "graph": {
+            "ap": 0.8271630667130341,
+            "hits": 11,
+            "known_licit_reviewed": 0,
+            "unknown_reviewed": 195
+          },
+          "tabular": {
+            "ap": 0.8545363307746104,
+            "hits": 51,
+            "known_licit_reviewed": 1,
+            "unknown_reviewed": 154
+          }
+        },
+        "n": 20857,
+        "net": -40,
+        "steps": {
+          "35": {
+            "added": 0,
+            "budget": 55,
+            "graph_hits": 0,
+            "graph_unknown": 55,
+            "known_positive": 182,
+            "lost": 29,
+            "n": 5507,
+            "tabular_hits": 29,
+            "tabular_unknown": 26,
+            "wallet_covered": 1304
+          },
+          "36": {
+            "added": 0,
+            "budget": 63,
+            "graph_hits": 0,
+            "graph_unknown": 63,
+            "known_positive": 33,
+            "lost": 11,
+            "n": 6393,
+            "tabular_hits": 11,
+            "tabular_unknown": 51,
+            "wallet_covered": 1312
+          },
+          "37": {
+            "added": 3,
+            "budget": 33,
+            "graph_hits": 4,
+            "graph_unknown": 29,
+            "known_positive": 40,
+            "lost": 4,
+            "n": 3306,
+            "tabular_hits": 5,
+            "tabular_unknown": 28,
+            "wallet_covered": 565
+          },
+          "38": {
+            "added": 0,
+            "budget": 28,
+            "graph_hits": 0,
+            "graph_unknown": 28,
+            "known_positive": 111,
+            "lost": 0,
+            "n": 2891,
+            "tabular_hits": 0,
+            "tabular_unknown": 28,
+            "wallet_covered": 687
+          },
+          "39": {
+            "added": 1,
+            "budget": 27,
+            "graph_hits": 7,
+            "graph_unknown": 20,
+            "known_positive": 81,
+            "lost": 0,
+            "n": 2760,
+            "tabular_hits": 6,
+            "tabular_unknown": 21,
+            "wallet_covered": 834
+          }
+        },
+        "train_n": 28938,
+        "train_positive": 3402,
+        "validation_n": 956,
+        "validation_positive": 60,
+        "wallet_covered_positive": 11
+      },
+      "2": {
+        "added": 32,
+        "budget": 206,
+        "covered": 4702,
+        "known": 5486,
+        "known_covered": 2640,
+        "known_positive": 447,
+        "lost": 22,
+        "models": {
+          "graph": {
+            "ap": 0.8136139062206408,
+            "hits": 62,
+            "known_licit_reviewed": 1,
+            "unknown_reviewed": 143
+          },
+          "tabular": {
+            "ap": 0.8679338729420706,
+            "hits": 52,
+            "known_licit_reviewed": 0,
+            "unknown_reviewed": 154
+          }
+        },
+        "n": 20857,
+        "net": 10,
+        "steps": {
+          "35": {
+            "added": 24,
+            "budget": 55,
+            "graph_hits": 30,
+            "graph_unknown": 25,
+            "known_positive": 182,
+            "lost": 0,
+            "n": 5507,
+            "tabular_hits": 6,
+            "tabular_unknown": 49,
+            "wallet_covered": 1304
+          },
+          "36": {
+            "added": 0,
+            "budget": 63,
+            "graph_hits": 9,
+            "graph_unknown": 53,
+            "known_positive": 33,
+            "lost": 11,
+            "n": 6393,
+            "tabular_hits": 20,
+            "tabular_unknown": 43,
+            "wallet_covered": 1312
+          },
+          "37": {
+            "added": 1,
+            "budget": 33,
+            "graph_hits": 7,
+            "graph_unknown": 26,
+            "known_positive": 40,
+            "lost": 0,
+            "n": 3306,
+            "tabular_hits": 6,
+            "tabular_unknown": 27,
+            "wallet_covered": 565
+          },
+          "38": {
+            "added": 2,
+            "budget": 28,
+            "graph_hits": 8,
+            "graph_unknown": 20,
+            "known_positive": 111,
+            "lost": 8,
+            "n": 2891,
+            "tabular_hits": 14,
+            "tabular_unknown": 14,
+            "wallet_covered": 687
+          },
+          "39": {
+            "added": 5,
+            "budget": 27,
+            "graph_hits": 8,
+            "graph_unknown": 19,
+            "known_positive": 81,
+            "lost": 3,
+            "n": 2760,
+            "tabular_hits": 6,
+            "tabular_unknown": 21,
+            "wallet_covered": 834
+          }
+        },
+        "train_n": 26905,
+        "train_positive": 2954,
+        "validation_n": 2033,
+        "validation_positive": 448,
+        "wallet_covered_positive": 11
+      },
+      "4": {
+        "added": 0,
+        "budget": 206,
+        "covered": 4702,
+        "known": 5486,
+        "known_covered": 2640,
+        "known_positive": 447,
+        "lost": 0,
+        "models": {
+          "graph": {
+            "ap": 0.43232516517190506,
+            "hits": 0,
+            "known_licit_reviewed": 17,
+            "unknown_reviewed": 189
+          },
+          "tabular": {
+            "ap": 0.5748829584229391,
+            "hits": 0,
+            "known_licit_reviewed": 18,
+            "unknown_reviewed": 188
+          }
+        },
+        "n": 20857,
+        "net": 0,
+        "steps": {
+          "35": {
+            "added": 0,
+            "budget": 55,
+            "graph_hits": 0,
+            "graph_unknown": 39,
+            "known_positive": 182,
+            "lost": 0,
+            "n": 5507,
+            "tabular_hits": 0,
+            "tabular_unknown": 41,
+            "wallet_covered": 1304
+          },
+          "36": {
+            "added": 0,
+            "budget": 63,
+            "graph_hits": 0,
+            "graph_unknown": 63,
+            "known_positive": 33,
+            "lost": 0,
+            "n": 6393,
+            "tabular_hits": 0,
+            "tabular_unknown": 60,
+            "wallet_covered": 1312
+          },
+          "37": {
+            "added": 0,
+            "budget": 33,
+            "graph_hits": 0,
+            "graph_unknown": 32,
+            "known_positive": 40,
+            "lost": 0,
+            "n": 3306,
+            "tabular_hits": 0,
+            "tabular_unknown": 32,
+            "wallet_covered": 565
+          },
+          "38": {
+            "added": 0,
+            "budget": 28,
+            "graph_hits": 0,
+            "graph_unknown": 28,
+            "known_positive": 111,
+            "lost": 0,
+            "n": 2891,
+            "tabular_hits": 0,
+            "tabular_unknown": 28,
+            "wallet_covered": 687
+          },
+          "39": {
+            "added": 0,
+            "budget": 27,
+            "graph_hits": 0,
+            "graph_unknown": 27,
+            "known_positive": 81,
+            "lost": 0,
+            "n": 2760,
+            "tabular_hits": 0,
+            "tabular_unknown": 27,
+            "wallet_covered": 834
+          }
+        },
+        "train_n": 25207,
+        "train_positive": 2542,
+        "validation_n": 1698,
+        "validation_positive": 412,
+        "wallet_covered_positive": 11
+      }
+    },
+    "40-44": {
+      "0": {
+        "added": 12,
+        "budget": 267,
+        "covered": 5720,
+        "known": 7458,
+        "known_covered": 2547,
+        "known_positive": 515,
+        "lost": 0,
+        "models": {
+          "graph": {
+            "ap": 0.41470444651635996,
+            "hits": 21,
+            "known_licit_reviewed": 19,
+            "unknown_reviewed": 227
+          },
+          "tabular": {
+            "ap": 0.3410056590266247,
+            "hits": 9,
+            "known_licit_reviewed": 21,
+            "unknown_reviewed": 237
+          }
+        },
+        "n": 27001,
+        "net": 12,
+        "steps": {
+          "40": {
+            "added": 1,
+            "budget": 44,
+            "graph_hits": 4,
+            "graph_unknown": 32,
+            "known_positive": 112,
+            "lost": 0,
+            "n": 4481,
+            "tabular_hits": 3,
+            "tabular_unknown": 33,
+            "wallet_covered": 879
+          },
+          "41": {
+            "added": 11,
+            "budget": 53,
+            "graph_hits": 17,
+            "graph_unknown": 35,
+            "known_positive": 116,
+            "lost": 0,
+            "n": 5342,
+            "tabular_hits": 6,
+            "tabular_unknown": 40,
+            "wallet_covered": 980
+          },
+          "42": {
+            "added": 0,
+            "budget": 71,
+            "graph_hits": 0,
+            "graph_unknown": 66,
+            "known_positive": 239,
+            "lost": 0,
+            "n": 7140,
+            "tabular_hits": 0,
+            "tabular_unknown": 68,
+            "wallet_covered": 1863
+          },
+          "43": {
+            "added": 0,
+            "budget": 50,
+            "graph_hits": 0,
+            "graph_unknown": 45,
+            "known_positive": 24,
+            "lost": 0,
+            "n": 5063,
+            "tabular_hits": 0,
+            "tabular_unknown": 49,
+            "wallet_covered": 853
+          },
+          "44": {
+            "added": 0,
+            "budget": 49,
+            "graph_hits": 0,
+            "graph_unknown": 49,
+            "known_positive": 24,
+            "lost": 0,
+            "n": 4975,
+            "tabular_hits": 0,
+            "tabular_unknown": 47,
+            "wallet_covered": 1145
+          }
+        },
+        "train_n": 33441,
+        "train_positive": 3717,
+        "validation_n": 1939,
+        "validation_positive": 192,
+        "wallet_covered_positive": 14
+      },
+      "2": {
+        "added": 1,
+        "budget": 267,
+        "covered": 5720,
+        "known": 7458,
+        "known_covered": 2547,
+        "known_positive": 515,
+        "lost": 0,
+        "models": {
+          "graph": {
+            "ap": 0.3752769219356034,
+            "hits": 1,
+            "known_licit_reviewed": 32,
+            "unknown_reviewed": 234
+          },
+          "tabular": {
+            "ap": 0.33109111111972295,
+            "hits": 0,
+            "known_licit_reviewed": 45,
+            "unknown_reviewed": 222
+          }
+        },
+        "n": 27001,
+        "net": 1,
+        "steps": {
+          "40": {
+            "added": 1,
+            "budget": 44,
+            "graph_hits": 1,
+            "graph_unknown": 24,
+            "known_positive": 112,
+            "lost": 0,
+            "n": 4481,
+            "tabular_hits": 0,
+            "tabular_unknown": 26,
+            "wallet_covered": 879
+          },
+          "41": {
+            "added": 0,
+            "budget": 53,
+            "graph_hits": 0,
+            "graph_unknown": 53,
+            "known_positive": 116,
+            "lost": 0,
+            "n": 5342,
+            "tabular_hits": 0,
+            "tabular_unknown": 42,
+            "wallet_covered": 980
+          },
+          "42": {
+            "added": 0,
+            "budget": 71,
+            "graph_hits": 0,
+            "graph_unknown": 65,
+            "known_positive": 239,
+            "lost": 0,
+            "n": 7140,
+            "tabular_hits": 0,
+            "tabular_unknown": 58,
+            "wallet_covered": 1863
+          },
+          "43": {
+            "added": 0,
+            "budget": 50,
+            "graph_hits": 0,
+            "graph_unknown": 43,
+            "known_positive": 24,
+            "lost": 0,
+            "n": 5063,
+            "tabular_hits": 0,
+            "tabular_unknown": 49,
+            "wallet_covered": 853
+          },
+          "44": {
+            "added": 0,
+            "budget": 49,
+            "graph_hits": 0,
+            "graph_unknown": 49,
+            "known_positive": 24,
+            "lost": 0,
+            "n": 4975,
+            "tabular_hits": 0,
+            "tabular_unknown": 47,
+            "wallet_covered": 1145
+          }
+        },
+        "train_n": 31235,
+        "train_positive": 3644,
+        "validation_n": 2206,
+        "validation_positive": 73,
+        "wallet_covered_positive": 14
+      },
+      "4": {
+        "added": 3,
+        "budget": 267,
+        "covered": 5720,
+        "known": 7458,
+        "known_covered": 2547,
+        "known_positive": 515,
+        "lost": 8,
+        "models": {
+          "graph": {
+            "ap": 0.2169295648727448,
+            "hits": 6,
+            "known_licit_reviewed": 28,
+            "unknown_reviewed": 233
+          },
+          "tabular": {
+            "ap": 0.2542472541815817,
+            "hits": 11,
+            "known_licit_reviewed": 19,
+            "unknown_reviewed": 237
+          }
+        },
+        "n": 27001,
+        "net": -5,
+        "steps": {
+          "40": {
+            "added": 3,
+            "budget": 44,
+            "graph_hits": 3,
+            "graph_unknown": 29,
+            "known_positive": 112,
+            "lost": 0,
+            "n": 4481,
+            "tabular_hits": 0,
+            "tabular_unknown": 33,
+            "wallet_covered": 879
+          },
+          "41": {
+            "added": 0,
+            "budget": 53,
+            "graph_hits": 3,
+            "graph_unknown": 40,
+            "known_positive": 116,
+            "lost": 0,
+            "n": 5342,
+            "tabular_hits": 3,
+            "tabular_unknown": 49,
+            "wallet_covered": 980
+          },
+          "42": {
+            "added": 0,
+            "budget": 71,
+            "graph_hits": 0,
+            "graph_unknown": 69,
+            "known_positive": 239,
+            "lost": 8,
+            "n": 7140,
+            "tabular_hits": 8,
+            "tabular_unknown": 58,
+            "wallet_covered": 1863
+          },
+          "43": {
+            "added": 0,
+            "budget": 50,
+            "graph_hits": 0,
+            "graph_unknown": 46,
+            "known_positive": 24,
+            "lost": 0,
+            "n": 5063,
+            "tabular_hits": 0,
+            "tabular_unknown": 49,
+            "wallet_covered": 853
+          },
+          "44": {
+            "added": 0,
+            "budget": 49,
+            "graph_hits": 0,
+            "graph_unknown": 49,
+            "known_positive": 24,
+            "lost": 0,
+            "n": 4975,
+            "tabular_hits": 0,
+            "tabular_unknown": 48,
+            "wallet_covered": 1145
+          }
+        },
+        "train_n": 29379,
+        "train_positive": 3425,
+        "validation_n": 1856,
+        "validation_positive": 219,
+        "wallet_covered_positive": 14
+      }
+    },
+    "45-49": {
+      "0": {
+        "added": 0,
+        "budget": 194,
+        "covered": 4738,
+        "known": 3726,
+        "known_covered": 2057,
+        "known_positive": 121,
+        "lost": 0,
+        "models": {
+          "graph": {
+            "ap": 0.07352184271749201,
+            "hits": 0,
+            "known_licit_reviewed": 1,
+            "unknown_reviewed": 193
+          },
+          "tabular": {
+            "ap": 0.03552693005548811,
+            "hits": 0,
+            "known_licit_reviewed": 8,
+            "unknown_reviewed": 186
+          }
+        },
+        "n": 19646,
+        "net": 0,
+        "steps": {
+          "45": {
+            "added": 0,
+            "budget": 55,
+            "graph_hits": 0,
+            "graph_unknown": 55,
+            "known_positive": 5,
+            "lost": 0,
+            "n": 5598,
+            "tabular_hits": 0,
+            "tabular_unknown": 51,
+            "wallet_covered": 1457
+          },
+          "46": {
+            "added": 0,
+            "budget": 35,
+            "graph_hits": 0,
+            "graph_unknown": 35,
+            "known_positive": 2,
+            "lost": 0,
+            "n": 3519,
+            "tabular_hits": 0,
+            "tabular_unknown": 35,
+            "wallet_covered": 782
+          },
+          "47": {
+            "added": 0,
+            "budget": 51,
+            "graph_hits": 0,
+            "graph_unknown": 51,
+            "known_positive": 22,
+            "lost": 0,
+            "n": 5121,
+            "tabular_hits": 0,
+            "tabular_unknown": 51,
+            "wallet_covered": 1230
+          },
+          "48": {
+            "added": 0,
+            "budget": 29,
+            "graph_hits": 0,
+            "graph_unknown": 28,
+            "known_positive": 36,
+            "lost": 0,
+            "n": 2954,
+            "tabular_hits": 0,
+            "tabular_unknown": 25,
+            "wallet_covered": 496
+          },
+          "49": {
+            "added": 0,
+            "budget": 24,
+            "graph_hits": 0,
+            "graph_unknown": 24,
+            "known_positive": 56,
+            "lost": 0,
+            "n": 2454,
+            "tabular_hits": 0,
+            "tabular_unknown": 24,
+            "wallet_covered": 773
+          }
+        },
+        "train_n": 39877,
+        "train_positive": 4376,
+        "validation_n": 2961,
+        "validation_positive": 48,
+        "wallet_covered_positive": 21
+      },
+      "2": {
+        "added": 0,
+        "budget": 194,
+        "covered": 4738,
+        "known": 3726,
+        "known_covered": 2057,
+        "known_positive": 121,
+        "lost": 0,
+        "models": {
+          "graph": {
+            "ap": 0.08114395542562011,
+            "hits": 0,
+            "known_licit_reviewed": 1,
+            "unknown_reviewed": 193
+          },
+          "tabular": {
+            "ap": 0.0381958916816251,
+            "hits": 0,
+            "known_licit_reviewed": 27,
+            "unknown_reviewed": 167
+          }
+        },
+        "n": 19646,
+        "net": 0,
+        "steps": {
+          "45": {
+            "added": 0,
+            "budget": 55,
+            "graph_hits": 0,
+            "graph_unknown": 55,
+            "known_positive": 5,
+            "lost": 0,
+            "n": 5598,
+            "tabular_hits": 0,
+            "tabular_unknown": 49,
+            "wallet_covered": 1457
+          },
+          "46": {
+            "added": 0,
+            "budget": 35,
+            "graph_hits": 0,
+            "graph_unknown": 35,
+            "known_positive": 2,
+            "lost": 0,
+            "n": 3519,
+            "tabular_hits": 0,
+            "tabular_unknown": 35,
+            "wallet_covered": 782
+          },
+          "47": {
+            "added": 0,
+            "budget": 51,
+            "graph_hits": 0,
+            "graph_unknown": 51,
+            "known_positive": 22,
+            "lost": 0,
+            "n": 5121,
+            "tabular_hits": 0,
+            "tabular_unknown": 34,
+            "wallet_covered": 1230
+          },
+          "48": {
+            "added": 0,
+            "budget": 29,
+            "graph_hits": 0,
+            "graph_unknown": 28,
+            "known_positive": 36,
+            "lost": 0,
+            "n": 2954,
+            "tabular_hits": 0,
+            "tabular_unknown": 25,
+            "wallet_covered": 496
+          },
+          "49": {
+            "added": 0,
+            "budget": 24,
+            "graph_hits": 0,
+            "graph_unknown": 24,
+            "known_positive": 56,
+            "lost": 0,
+            "n": 2454,
+            "tabular_hits": 0,
+            "tabular_unknown": 24,
+            "wallet_covered": 773
+          }
+        },
+        "train_n": 36591,
+        "train_positive": 4021,
+        "validation_n": 3286,
+        "validation_positive": 355,
+        "wallet_covered_positive": 21
+      },
+      "4": {
+        "added": 0,
+        "budget": 194,
+        "covered": 4738,
+        "known": 3726,
+        "known_covered": 2057,
+        "known_positive": 121,
+        "lost": 0,
+        "models": {
+          "graph": {
+            "ap": 0.08408301169580126,
+            "hits": 0,
+            "known_licit_reviewed": 1,
+            "unknown_reviewed": 193
+          },
+          "tabular": {
+            "ap": 0.055155854448277065,
+            "hits": 0,
+            "known_licit_reviewed": 24,
+            "unknown_reviewed": 170
+          }
+        },
+        "n": 19646,
+        "net": 0,
+        "steps": {
+          "45": {
+            "added": 0,
+            "budget": 55,
+            "graph_hits": 0,
+            "graph_unknown": 55,
+            "known_positive": 5,
+            "lost": 0,
+            "n": 5598,
+            "tabular_hits": 0,
+            "tabular_unknown": 51,
+            "wallet_covered": 1457
+          },
+          "46": {
+            "added": 0,
+            "budget": 35,
+            "graph_hits": 0,
+            "graph_unknown": 35,
+            "known_positive": 2,
+            "lost": 0,
+            "n": 3519,
+            "tabular_hits": 0,
+            "tabular_unknown": 35,
+            "wallet_covered": 782
+          },
+          "47": {
+            "added": 0,
+            "budget": 51,
+            "graph_hits": 0,
+            "graph_unknown": 51,
+            "known_positive": 22,
+            "lost": 0,
+            "n": 5121,
+            "tabular_hits": 0,
+            "tabular_unknown": 34,
+            "wallet_covered": 1230
+          },
+          "48": {
+            "added": 0,
+            "budget": 29,
+            "graph_hits": 0,
+            "graph_unknown": 28,
+            "known_positive": 36,
+            "lost": 0,
+            "n": 2954,
+            "tabular_hits": 0,
+            "tabular_unknown": 26,
+            "wallet_covered": 496
+          },
+          "49": {
+            "added": 0,
+            "budget": 24,
+            "graph_hits": 0,
+            "graph_unknown": 24,
+            "known_positive": 56,
+            "lost": 0,
+            "n": 2454,
+            "tabular_hits": 0,
+            "tabular_unknown": 24,
+            "wallet_covered": 773
+          }
+        },
+        "train_n": 34197,
+        "train_positive": 3828,
+        "validation_n": 2394,
+        "validation_positive": 193,
+        "wallet_covered_positive": 21
+      }
+    }
+  }
+}
