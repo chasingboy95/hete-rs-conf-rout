@@ -1,0 +1,59 @@
+{
+  "status": "stop",
+  "ranking_change": [],
+  "deployment_change": [],
+  "windows": {
+    "32": {
+      "n": 62340,
+      "positives": 59,
+      "budget": 623,
+      "models": {
+        "gbdt": {
+          "ap": 0.6490003572337061,
+          "top_hits": 47,
+          "deployed": 510,
+          "deployed_hits": 47
+        },
+        "logistic": {
+          "ap": 0.4791025693555797,
+          "top_hits": 49,
+          "deployed": 786,
+          "deployed_hits": 49
+        }
+      }
+    },
+    "40": {
+      "n": 59942,
+      "positives": 77,
+      "budget": 599,
+      "models": {
+        "gbdt": {
+          "ap": 0.7673948951914585,
+          "top_hits": 65,
+          "deployed": 448,
+          "deployed_hits": 65
+        },
+        "logistic": {
+          "ap": 0.6106811839164359,
+          "top_hits": 65,
+          "deployed": 751,
+          "deployed_hits": 66
+        }
+      }
+    }
+  },
+  "train_n": 144786,
+  "validation_n": 17739,
+  "validation_budget": 177,
+  "calibration": {
+    "gbdt": {
+      "threshold": 0.004717923690223885,
+      "reviewed": 177
+    },
+    "logistic": {
+      "threshold": 0.009208949497635222,
+      "reviewed": 177
+    }
+  },
+  "source_sha256": "fdaf12730dc1fc426f318b71349f24f5c5fd00aa1152940be7e7509ae3d89d2a"
+}
