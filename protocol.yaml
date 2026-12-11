@@ -1,0 +1,23 @@
+version: 1
+source_commit: a64ff7523e187a24251f7ca88435d2c9d8f7dcd9
+split_seeds: [11, 23, 47]
+train_val_test: [0.60, 0.20, 0.20]
+rewire: {relation: net_rtr, seed: 101, fraction: 0.001, pool_fraction: 0.20, proposal_limit: 1000000}
+degree_bins: empirical deciles by degree; equal degrees stay together
+concentration: stratified pool; prefer original edges incident to previously touched endpoints
+dispersion: fresh endpoints; match ordered degree bins of both original edges at every swap
+backbone: additive logistic regression, train-only scaling, L2 C=1, unweighted, self and three relation-neighbor means, zero for empty
+fit_scope: original graph once per split; reuse weights for both perturbed graphs
+diagnostic: maximum absolute deviation of one relation logit contribution from mean of other two
+ties: [rur, rtr, rsr]
+selection: all three neighborhoods nonempty and D>0; descending D then ascending node id; floor(0.10 * scoring population)
+action: multiply chosen contribution by 0.5
+controls: [full, validation_AP_best_global_single_relation_deletion, random_matched_by_relation_and_zero_contribution, label_oracle_relaxed_budget]
+random_seeds: integers 0 through 99
+oracle: extrema across full and all three half-weight logits; maximum for positives and minimum for negatives
+metric: sklearn.average_precision_score
+switch_rate: count actually changed logits / number scored
+freeze: hash all validation choices and predictions for all conditions before joint test evaluation
+continue: original AP gain over full positive on all splits and mean >=0.005 and beats global and mean random on every split
+stop: otherwise stop new gate development; if oracle gain <0.005 on every split close this backbone/action route
+mechanism: require concentration advantage on every split and concentrated touched-node enrichment >1 on every split
