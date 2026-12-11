@@ -1,0 +1,20 @@
+{
+  "YelpChi.mat": "fedb35a8fa539b27866244d3515a47a76b20080cdacb33112da3458fd2487b42",
+  "YelpChi.zip": "3a31296b951e6c8158dddb783ff2c62709fa987d106bbe21e59f8e119053cec3",
+  "prepare.py": "047840c62b6834d173939b6308dcc4b2041cc1402f8c1bda23de03e3c41ec829",
+  "prepared/audit.json": "cd7c6388d4aafd6ea74d977b9616ea691dcfac85a703dfa3e16d46681a3f61d9",
+  "prepared/concentrated_edits.npz": "17f0d296fd9b1ae43993e2edf290bd7460e39f1bb2db363264e2180d3df29148",
+  "prepared/concentrated_rtr.npz": "d05b5940ad4b0e3f57fb9d1a85361020a0839b64d143883c09e8ead2e7894d6b",
+  "prepared/dispersed_edits.npz": "cec1ad69ff1f9ad4079412a7fae1938885b90cf6406abc72a7d7e516d6493d93",
+  "prepared/dispersed_rtr.npz": "02b06d16f457bec60547b0e158a4844463c3e9d520e92116ee41b515be55de27",
+  "prepared/seed_11/development.npz": "802cd1a64c8ff4808b254305508a5ef4f6aa2d0254c0591c9a9f0058dc4ea834",
+  "prepared/seed_11/sealed/test.npy": "29959f4ee17a48f2506182a3ed98af885a49d2d21df7cd0b82275d0951981089",
+  "prepared/seed_23/development.npz": "0d7b527fccd6840a01c55ed94f386201507d06d8727a6ec41800b8ffb1d24158",
+  "prepared/seed_23/sealed/test.npy": "7290e5e78d50973eed470c06be3a426f5f119f59ce968a5da5605fc990299cdf",
+  "prepared/seed_47/development.npz": "bd0bd2341359a8c958154796727dc05b3a542a587fd9996cce3d36e3e660c0a2",
+  "prepared/seed_47/sealed/test.npy": "01d08097df98e90b5f799537f93af713259b2d65e340fd6cd96bb9ecc56b54ca",
+  "prepared/split_11.npz": "c47e15cb01e08992ac810b4239b51106adb9986ed13f012ea2bf9c1fcb14a5c1",
+  "prepared/split_23.npz": "ac5941ffb75e4551f145b8c265762814f2be502dafe4002c5172642b0a4074af",
+  "prepared/split_47.npz": "86987da5559bd2c6e0839e95878bc3319a9e28d003574f99b7148ebfbe5ec912",
+  "protocol.yaml": "ec034091eb7d1e6cc3be197cc4dbd7f8ffc05d2fcfe28a7f49bcede20b2fc16f"
+}
