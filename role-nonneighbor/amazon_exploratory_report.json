@@ -1,0 +1,256 @@
+{
+  "data_and_freeze": {
+    "data_sha256": "4b7e3f9cccc62b736792707393ccd74332a1a0592dba128ac6b2989bf1ee9d63",
+    "execution_lock": "1f7ec021b2d235a4f86d4ebbdc9b69174821c427",
+    "feature_count": 25,
+    "frozen": {
+      "freeze_11.npz": "7d7733fd9d06416532145eb73761acdf419579f250e248426e09e71e773b8712",
+      "freeze_23.npz": "67dbc919c4de1c1c55bb4967be365c0891da656b66bf7816115ae9b5b6068423",
+      "freeze_47.npz": "8050c769ed6ee7e933cf4bb0ce8889a4a97a363c7430d7fc7c59bfa2275d2275"
+    },
+    "isolated": 0,
+    "nodes": 11944,
+    "relation_edges": {
+      "net_upu": 175608,
+      "net_usu": 3566479,
+      "net_uvu": 1036737
+    },
+    "script_sha256": "b314e442b7c54cb6e617b16e4ed4bc1973c07d02ba86ee2f88dc8b8d0b6e4cb3",
+    "union_edges": 4417576,
+    "versions": {
+      "igraph": "0.11.8",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "sklearn": "1.8.0"
+    }
+  },
+  "decision": "stop",
+  "exploratory": true,
+  "manifest_sha256": "771844fea76f056325d57168cb5425789ded9c50975cf2fb9c8309b4369e7086",
+  "meets_descriptive_gate": false,
+  "next_dataset": false,
+  "splits": {
+    "11": {
+      "cutoff": 5.670255018289776,
+      "fallback_count": 0,
+      "methods": {
+        "global": {
+          "ap": 0.2035186264852958,
+          "budget_low": 13,
+          "fp": 76,
+          "lost_low": 0,
+          "low_found": 13,
+          "new_low": 13,
+          "threshold": 1.105324074074074
+        },
+        "local": {
+          "ap": 0.3733637960649967,
+          "budget_low": 0,
+          "fp": 94,
+          "lost_low": 0,
+          "low_found": 0,
+          "new_low": 0,
+          "threshold": 0.9178240740740741
+        },
+        "random": {
+          "ap": 0.2057737731271437,
+          "budget_low": 13,
+          "fp": 82,
+          "lost_low": 0,
+          "low_found": 13,
+          "new_low": 13,
+          "threshold": 1.095775462962963
+        },
+        "role": {
+          "ap": 0.201954984651382,
+          "budget_low": 13,
+          "fp": 73,
+          "lost_low": 0,
+          "low_found": 13,
+          "new_low": 13,
+          "threshold": 1.0986689814814814
+        }
+      },
+      "positive_support": {
+        "test": 173,
+        "train": 494,
+        "validation": 154
+      },
+      "reference_min": 16,
+      "role_minus": {
+        "global": {
+          "ap": -0.0015636418339138036,
+          "budget_low": 0,
+          "fp": -3,
+          "low_found": 0
+        },
+        "local": {
+          "ap": -0.1714088114136147,
+          "budget_low": 13,
+          "fp": -21,
+          "low_found": 13
+        },
+        "random": {
+          "ap": -0.0038187884757616974,
+          "budget_low": 0,
+          "fp": -9,
+          "low_found": 0
+        }
+      },
+      "split_pass": false,
+      "test_fp_budget": 77,
+      "test_low_positives": 38,
+      "test_normals": 1555,
+      "test_size": 1728,
+      "validation_fp_budget": 78
+    },
+    "23": {
+      "cutoff": 5.599535640311535,
+      "fallback_count": 0,
+      "methods": {
+        "global": {
+          "ap": 0.1720944040333055,
+          "budget_low": 6,
+          "fp": 99,
+          "lost_low": 0,
+          "low_found": 8,
+          "new_low": 8,
+          "threshold": 1.1030092592592593
+        },
+        "local": {
+          "ap": 0.40016389923425527,
+          "budget_low": 0,
+          "fp": 64,
+          "lost_low": 0,
+          "low_found": 0,
+          "new_low": 0,
+          "threshold": 0.9137731481481481
+        },
+        "random": {
+          "ap": 0.17723922286052232,
+          "budget_low": 7,
+          "fp": 96,
+          "lost_low": 0,
+          "low_found": 10,
+          "new_low": 10,
+          "threshold": 1.1021412037037037
+        },
+        "role": {
+          "ap": 0.15488306655457074,
+          "budget_low": 6,
+          "fp": 99,
+          "lost_low": 0,
+          "low_found": 8,
+          "new_low": 8,
+          "threshold": 1.1009837962962963
+        }
+      },
+      "positive_support": {
+        "test": 142,
+        "train": 524,
+        "validation": 155
+      },
+      "reference_min": 16,
+      "role_minus": {
+        "global": {
+          "ap": -0.017211337478734767,
+          "budget_low": 0,
+          "fp": 0,
+          "low_found": 0
+        },
+        "local": {
+          "ap": -0.24528083267968454,
+          "budget_low": 6,
+          "fp": 35,
+          "low_found": 8
+        },
+        "random": {
+          "ap": -0.022356156305951586,
+          "budget_low": -1,
+          "fp": 3,
+          "low_found": -2
+        }
+      },
+      "split_pass": false,
+      "test_fp_budget": 79,
+      "test_low_positives": 29,
+      "test_normals": 1586,
+      "test_size": 1728,
+      "validation_fp_budget": 78
+    },
+    "47": {
+      "cutoff": 5.663255840821951,
+      "fallback_count": 0,
+      "methods": {
+        "global": {
+          "ap": 0.24125545688956843,
+          "budget_low": 12,
+          "fp": 60,
+          "lost_low": 0,
+          "low_found": 11,
+          "new_low": 11,
+          "threshold": 1.1148726851851851
+        },
+        "local": {
+          "ap": 0.44207753124048227,
+          "budget_low": 0,
+          "fp": 70,
+          "lost_low": 0,
+          "low_found": 0,
+          "new_low": 0,
+          "threshold": 0.9155092592592593
+        },
+        "random": {
+          "ap": 0.24040711999250658,
+          "budget_low": 12,
+          "fp": 61,
+          "lost_low": 0,
+          "low_found": 10,
+          "new_low": 10,
+          "threshold": 1.1134259259259258
+        },
+        "role": {
+          "ap": 0.21985330110719645,
+          "budget_low": 15,
+          "fp": 56,
+          "lost_low": 0,
+          "low_found": 9,
+          "new_low": 9,
+          "threshold": 1.1076388888888888
+        }
+      },
+      "positive_support": {
+        "test": 176,
+        "train": 475,
+        "validation": 170
+      },
+      "reference_min": 16,
+      "role_minus": {
+        "global": {
+          "ap": -0.02140215578237198,
+          "budget_low": 3,
+          "fp": -4,
+          "low_found": -2
+        },
+        "local": {
+          "ap": -0.22222423013328582,
+          "budget_low": 15,
+          "fp": -14,
+          "low_found": 9
+        },
+        "random": {
+          "ap": -0.020553818885310132,
+          "budget_low": 3,
+          "fp": -5,
+          "low_found": -1
+        }
+      },
+      "split_pass": false,
+      "test_fp_budget": 77,
+      "test_low_positives": 41,
+      "test_normals": 1552,
+      "test_size": 1728,
+      "validation_fp_budget": 77
+    }
+  }
+}
