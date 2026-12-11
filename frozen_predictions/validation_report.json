@@ -1,0 +1,404 @@
+{
+  "11": {
+    "concentrated": {
+      "global_candidates_ap": {
+        "rsr": 0.41349684744342674,
+        "rtr": 0.45720343646236655,
+        "rur": 0.4413660125185382
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 168,
+          "rtr": 96,
+          "rur": 655
+        },
+        "eligible": 4711,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.4539656178715224,
+        "global_drop": 0.45720343646236655,
+        "local": 0.4570518013268439,
+        "random_max": 0.457505227232027,
+        "random_mean": 0.45485108716287725,
+        "random_min": 0.45230521988907985
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 170,
+          "rtr": 64,
+          "rur": 685
+        },
+        "eligible": 4692,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    },
+    "dispersed": {
+      "global_candidates_ap": {
+        "rsr": 0.41354597785064606,
+        "rtr": 0.45720343646236655,
+        "rur": 0.4414095157409105
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 168,
+          "rtr": 96,
+          "rur": 655
+        },
+        "eligible": 4711,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.45401312643187575,
+        "global_drop": 0.45720343646236655,
+        "local": 0.45716337599088824,
+        "random_max": 0.45818996255437183,
+        "random_mean": 0.4547829301709037,
+        "random_min": 0.45142900981110823
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 170,
+          "rtr": 64,
+          "rur": 685
+        },
+        "eligible": 4692,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    },
+    "original": {
+      "global_candidates_ap": {
+        "rsr": 0.41352229730256224,
+        "rtr": 0.45720343646236655,
+        "rur": 0.44138898267780635
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 168,
+          "rtr": 96,
+          "rur": 655
+        },
+        "eligible": 4711,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.45398935592812634,
+        "global_drop": 0.45720343646236655,
+        "local": 0.457117626105521,
+        "random_max": 0.45738675385159683,
+        "random_mean": 0.4547259634292798,
+        "random_min": 0.45222625787521353
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 170,
+          "rtr": 64,
+          "rur": 685
+        },
+        "eligible": 4692,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    }
+  },
+  "23": {
+    "concentrated": {
+      "global_candidates_ap": {
+        "rsr": 0.4190176607729607,
+        "rtr": 0.4495024156365254,
+        "rur": 0.42816142705334764
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 213,
+          "rtr": 110,
+          "rur": 596
+        },
+        "eligible": 4794,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.45012669070482686,
+        "global_drop": 0.4495024156365254,
+        "local": 0.44798817092500126,
+        "random_max": 0.4519056743806362,
+        "random_mean": 0.4493377067431365,
+        "random_min": 0.4463508229367491
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 223,
+          "rtr": 99,
+          "rur": 597
+        },
+        "eligible": 4687,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    },
+    "dispersed": {
+      "global_candidates_ap": {
+        "rsr": 0.4189306537276447,
+        "rtr": 0.4495024156365254,
+        "rur": 0.42810340894477383
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 213,
+          "rtr": 109,
+          "rur": 597
+        },
+        "eligible": 4794,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.4500339273530973,
+        "global_drop": 0.4495024156365254,
+        "local": 0.44789091952165905,
+        "random_max": 0.45212991366895766,
+        "random_mean": 0.44938985996407416,
+        "random_min": 0.4467358847485456
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 223,
+          "rtr": 99,
+          "rur": 597
+        },
+        "eligible": 4687,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    },
+    "original": {
+      "global_candidates_ap": {
+        "rsr": 0.4190156672397323,
+        "rtr": 0.4495024156365254,
+        "rur": 0.42817800292404407
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 213,
+          "rtr": 110,
+          "rur": 596
+        },
+        "eligible": 4794,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.45014310110755384,
+        "global_drop": 0.4495024156365254,
+        "local": 0.44801240210754845,
+        "random_max": 0.451972411765147,
+        "random_mean": 0.4494428287811358,
+        "random_min": 0.44636853027877726
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 223,
+          "rtr": 99,
+          "rur": 597
+        },
+        "eligible": 4687,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    }
+  },
+  "47": {
+    "concentrated": {
+      "global_candidates_ap": {
+        "rsr": 0.4169469533992557,
+        "rtr": 0.45906083722321805,
+        "rur": 0.4395690954755842
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 209,
+          "rtr": 108,
+          "rur": 602
+        },
+        "eligible": 4720,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.45816214535920524,
+        "global_drop": 0.45906083722321805,
+        "local": 0.4570246782615779,
+        "random_max": 0.4610109423569449,
+        "random_mean": 0.4575219262375249,
+        "random_min": 0.45513680136480733
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 219,
+          "rtr": 130,
+          "rur": 570
+        },
+        "eligible": 4734,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    },
+    "dispersed": {
+      "global_candidates_ap": {
+        "rsr": 0.41689149510113443,
+        "rtr": 0.45906083722321805,
+        "rur": 0.4395437425975995
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 209,
+          "rtr": 108,
+          "rur": 602
+        },
+        "eligible": 4720,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.45808510181264944,
+        "global_drop": 0.45906083722321805,
+        "local": 0.4568372405168047,
+        "random_max": 0.4608702636325365,
+        "random_mean": 0.4575153751690029,
+        "random_min": 0.45534929594660817
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 218,
+          "rtr": 130,
+          "rur": 571
+        },
+        "eligible": 4734,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    },
+    "original": {
+      "global_candidates_ap": {
+        "rsr": 0.4169388809703434,
+        "rtr": 0.45906083722321805,
+        "rur": 0.4395962354956793
+      },
+      "global_relation": "rtr",
+      "test_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 209,
+          "rtr": 108,
+          "rur": 602
+        },
+        "eligible": 4720,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      },
+      "validation_ap": {
+        "full": 0.4581585376465769,
+        "global_drop": 0.45906083722321805,
+        "local": 0.45699297390892296,
+        "random_max": 0.4599203979925751,
+        "random_mean": 0.4577295949108195,
+        "random_min": 0.45581524633150244
+      },
+      "validation_switches": {
+        "changed": 919,
+        "changed_by_relation": {
+          "rsr": 218,
+          "rtr": 130,
+          "rur": 571
+        },
+        "eligible": 4734,
+        "n": 9191,
+        "random_max": 919,
+        "random_min": 919,
+        "rate": 0.09998911979109999,
+        "selected": 919
+      }
+    }
+  }
+}
